@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AF 2.2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Ambiente y Sustentabilidad.</h1>
+  <h2>Pagina web Fase 1 y Fase 2.</h2>
+
+  <div class="selector">
+    <label for="presentacion">Selecciona la fase:</label>
+    <select id="presentacion">
+      <option value="">Selecciona una opcion</option>
+      <option value="fase1">Fase 1: Principios Básicos de la Naturaleza</option>
+      <option value="fase2">Fase 2: Principios de Sustentabilidad</option>
+    </select>
+  </div>
+
+  <!-- Fase 1 -->
+  <div id="fase1" class="contenido">
+    <iframe src="fase1.html" width="100%" height="600px" style="border:none;"></iframe>
+  </div>
+
+  <!-- Fase 2 -->
+  <div id="fase2" class="contenido">
+    <iframe src="fase2.html" width="100%" height="600px" style="border:none;"></iframe>
+  </div>
+
+  <script>
+    const selector = document.getElementById('presentacion');
+    const contenidos = document.querySelectorAll('.contenido');
+
+    selector.addEventListener('change', function() {
+      contenidos.forEach(c => c.classList.remove('active'));
+      if (this.value) {
+        document.getElementById(this.value).classList.add('active');
+      }
+    });
+  </script>
+    <div class="portada">
+    <p><strong>Equipo 1 – Ambiente y sustentabilidad (No escolarizada)</strong></p>
+    <p><strong>Docente:</strong> Deisy Jaquline Olazaran Vázquez</p>
+    <p><strong>Grupo:</strong> 047</p>
+    <p><strong>Fecha de entrega:</strong> 16/03/2026</p>
+
+    <h3>Integrantes:</h3>
+    <ul>
+      <li>Christian García Martínez – 1971124 – ITS</li>
+      <li>Roberto Carlos Lozano Páez – 2222950 – ITS</li>
+      <li>Génesis Jirehl Agustín González – 2073010 – ITS</li>
+      <li>Diana Laura Tello Salinas – 2070003 – ITS</li>
+      <li>Obdulio Rincón Flores – 2222891 – ITS</li>
+    </ul>
+  </div>
+  <link rel="stylesheet" href="index.css">
+</body>
+</html>
